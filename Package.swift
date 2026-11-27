@@ -17,8 +17,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "StorifyMe",
-            url: "https://sdk.storifyme.com/ios/3.0.0/StorifyMe.zip",
-            checksum: "1d530a25dda4756be18fda8e789514e3b3df463348d656cd80f6cc501839391e"
+            url: "https://sdk.storifyme.com/ios/3.0.1/StorifyMe.zip",
+            checksum: "30591157939bea4762aaa09b498063b95479ec4088409d8c06e7a8bb8a1ecdb1"
         )
     ],
     swiftLanguageVersions: [.v5]
